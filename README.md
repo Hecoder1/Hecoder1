@@ -16,7 +16,7 @@ I submitted a Java rule that flags the line where a `.properties` file enables b
 
 TracePin analyzes logs locally. With your approval, it sends a redacted excerpt to DeepSeek. If the model cites a line outside that excerpt, the server rejects the answer and you keep the local report.
 
-[Redis demo](https://tracepin.pages.dev/) · [Validation code](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/server/ai.mjs#L66-L76) · [Tests](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/tests/ai.test.mjs#L220-L239)
+[Redis demo](https://tracepin.pages.dev/) · [Redaction](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/server/redact.mjs) · [Validation code](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/server/ai.mjs#L66-L76) · [Tests](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/tests/ai.test.mjs#L220-L239)
 
 **[Dev Toolbox](https://github.com/Hecoder1/Dev-Toolbox) · Offline API tools**
 
