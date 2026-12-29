@@ -20,7 +20,7 @@ TracePin 先在浏览器里分析日志，用户确认后才把脱敏片段发�
 
 **[Dev Toolbox](https://github.com/Hecoder1/Dev-Toolbox) · 离线接口调试工具箱**
 
-我写了一个 [JSON 对比算法](https://github.com/Hecoder1/Dev-Toolbox/blob/5b8e5e1355b99caf39cb59afaaf582c686a238ab/src/features/json-diff/utils.ts#L62-L138)，可以在浏览器里对比两次接口响应。打开[示例数据](https://hecoder1.github.io/Dev-Toolbox/#/json-diff)，按 `$.limits` 过滤，就能看到两个类型发生变化的字段。
+我写了一个 [JSON 对比算法](https://github.com/Hecoder1/Dev-Toolbox/blob/5b8e5e1355b99caf39cb59afaaf582c686a238ab/src/features/json-diff/utils.ts#L62-L138)，可以在浏览器里对比两次接口响应。打开[示例数据](https://hecoder1.github.io/Dev-Toolbox/#/json-diff)，按 `$.limits` 过滤，就能看到两个类型发生变化的字段。 [单元测试](https://github.com/Hecoder1/Dev-Toolbox/blob/5b8e5e1355b99caf39cb59afaaf582c686a238ab/src/features/json-diff/utils.test.ts)
 
 ## Java 后端与大模型应用项目
 

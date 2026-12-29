@@ -20,7 +20,7 @@ TracePin analyzes logs locally. With your approval, it sends a redacted excerpt 
 
 **[Dev Toolbox](https://github.com/Hecoder1/Dev-Toolbox) · Offline API tools**
 
-I wrote a [JSON diff algorithm](https://github.com/Hecoder1/Dev-Toolbox/blob/5b8e5e1355b99caf39cb59afaaf582c686a238ab/src/features/json-diff/utils.ts#L62-L138) to compare API responses locally. Filter the [sample diff](https://hecoder1.github.io/Dev-Toolbox/#/json-diff) by `$.limits` to see two fields that changed type.
+I wrote a [JSON diff algorithm](https://github.com/Hecoder1/Dev-Toolbox/blob/5b8e5e1355b99caf39cb59afaaf582c686a238ab/src/features/json-diff/utils.ts#L62-L138) to compare API responses locally. Filter the [sample diff](https://hecoder1.github.io/Dev-Toolbox/#/json-diff) by `$.limits` to see two fields that changed type. [Unit tests](https://github.com/Hecoder1/Dev-Toolbox/blob/5b8e5e1355b99caf39cb59afaaf582c686a238ab/src/features/json-diff/utils.test.ts)
 
 ## Java & LLM projects
 
