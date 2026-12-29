@@ -16,7 +16,7 @@
 
 TracePin 先在浏览器里分析日志，用户确认后才把脱敏片段发给 DeepSeek。如果模型引用了片段里不存在的行号，服务端就会拒绝这次回答，页面仍保留本地报告。
 
-[Redis 示例](https://tracepin.pages.dev/) · [模型输出校验](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/server/ai.mjs#L66-L76) · [回归测试](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/tests/ai.test.mjs#L220-L239)
+[Redis 示例](https://tracepin.pages.dev/) · [日志脱敏](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/server/redact.mjs) · [模型输出校验](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/server/ai.mjs#L66-L76) · [回归测试](https://github.com/Hecoder1/TracePin/blob/4f5c7338ddbcab70ee7fd73f2dec66c00b7b26ff/tests/ai.test.mjs#L220-L239)
 
 **[Dev Toolbox](https://github.com/Hecoder1/Dev-Toolbox) · 离线接口调试工具箱**
 
